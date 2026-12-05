@@ -1,5 +1,6 @@
 {
 	"version" : "0.7",
+	"modManagerVersion" : ">=1.0",
 	"author" : "zed2000",
 	
 	"name" :  {
